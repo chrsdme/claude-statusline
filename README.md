@@ -1,3 +1,9 @@
+<div align="center">
+
+![Claude Statusline](assets/git-profile/banner.svg)
+
+</div>
+
 # claude-statusline
 
 A two-row status line for Claude Code. One Python file, no dependencies besides Python 3.8+ and git, no network.
