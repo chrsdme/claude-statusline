@@ -2,6 +2,8 @@
 
 ![Claude Statusline](assets/git-profile/banner.svg)
 
+[![Install](assets/git-profile/nav-1.svg)](#install-any-machine) [![Requirements](assets/git-profile/nav-2.svg)](#what-it-needs) [![Tests](assets/git-profile/nav-3.svg)](#tests)
+
 </div>
 
 # claude-statusline
